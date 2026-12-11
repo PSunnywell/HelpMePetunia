@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Helpful learning resources, accessibility tips and practical guidance.">
+<title>Help Me Petunia | Learning Resources</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="header-inner"><a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 100 100" width="60" height="60"><g fill="#e9a8c5"><ellipse cx="50" cy="27" rx="19" ry="24"/><ellipse cx="50" cy="27" rx="19" ry="24" transform="rotate(72 50 50)"/><ellipse cx="50" cy="27" rx="19" ry="24" transform="rotate(144 50 50)"/><ellipse cx="50" cy="27" rx="19" ry="24" transform="rotate(216 50 50)"/><ellipse cx="50" cy="27" rx="19" ry="24" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="17" fill="#fff1b8"/><g fill="#49364f"><circle cx="44" cy="47" r="2"/><circle cx="56" cy="47" r="2"/></g><path d="M43 54 Q50 61 57 54" fill="none" stroke="#49364f" stroke-width="2" stroke-linecap="round"/></svg><span>Help Me Petunia<small>A little help goes a long way.</small></span></a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="#resources">Resources</a><a href="#tip">Monthly tip</a><a href="#about">About</a></nav></div></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title"><div><p class="eyebrow">A little curious? You're in the right place.</p><h1 id="hero-title">Digital Accessibility made a little sweeter.</h1><p>Helpful tips, practical resources, and easy-to-follow guidance to make learning something new a little easier.</p><a class="button" href="#resources">Explore the resources</a></div><svg class="hero-art" aria-hidden="true" viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#fff1b8"/><path d="M100 164 Q80 125 100 78 M100 137 Q45 135 49 103 Q85 103 100 137 M99 115 Q151 114 152 82 Q115 82 99 115" fill="#87b99a" stroke="#638b73" stroke-width="2"/><g fill="#e9a8c5" stroke="#d48faf"><ellipse cx="100" cy="43" rx="25" ry="33"/><ellipse cx="100" cy="43" rx="25" ry="33" transform="rotate(72 100 73)"/><ellipse cx="100" cy="43" rx="25" ry="33" transform="rotate(144 100 73)"/><ellipse cx="100" cy="43" rx="25" ry="33" transform="rotate(216 100 73)"/><ellipse cx="100" cy="43" rx="25" ry="33" transform="rotate(288 100 73)"/></g><circle cx="100" cy="73" r="19" fill="#fff1b8"/><circle cx="93" cy="70" r="2.5" fill="#49364f"/><circle cx="107" cy="70" r="2.5" fill="#49364f"/><path d="M92 78 Q100 86 108 78" stroke="#49364f" stroke-width="2" fill="none"/><path d="M68 151 H132 L122 183 H78 Z" fill="#b9a4d9"/></svg></section>
+<section class="monthly-tip" id="tip" aria-labelledby="tip-title"><div class="tip-header"><span class="tip-icon" aria-hidden="true">&#10024;</span><div><h2 id="tip-title">Petunia's Tip of the Month</h2><!-- Update date and content each month. --><time datetime="2026-12">December 2026</time></div></div><h3>Make your links meaningful.</h3><p>Instead of using vague phrases like “Click here,” write descriptive links that tell readers exactly what to expect.</p><div class="examples"><div class="avoid"><strong>Instead of this</strong><p>“Click here”</p></div><div class="preferred"><strong>Try this</strong><p>“Download the course syllabus”</p></div></div><a href="https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html">Learn more about descriptive links</a></section>
+<section id="resources" aria-labelledby="resource-title"><h2 id="resource-title">What can I help you with?</h2><p>Find a little inspiration or a practical answer.</p><div class="filters"><label for="query">Search resources</label><input id="query" type="search" placeholder="Find a resource..."><div class="chips" role="group" aria-label="Filter by category"><button type="button" aria-pressed="true" data-filter="all">All resources</button><button type="button" aria-pressed="false" data-filter="accessibility">Accessibility</button><button type="button" aria-pressed="false" data-filter="technology">Technology</button><button type="button" aria-pressed="false" data-filter="tutorials">Tutorials</button><button type="button" aria-pressed="false" data-filter="templates">Templates</button></div></div><p id="results" role="status">6 resources</p><div class="card-grid">
+<a class="resource pink" data-category="accessibility" href="accessible-course-materials1004.html"><span aria-hidden="true" class="symbol">&#9734;</span><h3>Accessible Materials</h3><p>Create content everyone can use.</p><span class="more">Explore materials &rarr;</span></a>
+<a class="resource mint" data-category="tutorials technology" href="training.html"><span aria-hidden="true" class="symbol">&#9728;</span><h3>Tips &amp; Tutorials</h3><p>Learn something new, step by step.</p><span class="more">Explore tutorials &rarr;</span></a>
+<a class="resource lavender" data-category="templates technology" href="tools%20(1).html"><span aria-hidden="true" class="symbol">&#9881;</span><h3>Tools &amp; Templates</h3><p>Make your everyday tasks easier.</p><span class="more">Explore tools &rarr;</span></a>
+<a class="resource lemon" data-category="accessibility tutorials" href="policies.html"><span aria-hidden="true" class="symbol">&#9671;</span><h3>Guides &amp; Resources</h3><p>Find answers and helpful ideas.</p><span class="more">Explore guides &rarr;</span></a>
+<a class="resource peach" data-category="accessibility technology" href="support.html"><span aria-hidden="true" class="symbol">&#9825;</span><h3>Help &amp; Support</h3><p>A little extra help when you need it.</p><span class="more">Find support &rarr;</span></a>
+<a class="resource pink" data-category="all-only" href="#about"><span aria-hidden="true" class="symbol">&#10047;</span><h3>Meet Petunia</h3><p>Get to know the person behind it all.</p><span class="more">About Petunia &rarr;</span></a>
+</div></section>
+<section class="featured" aria-labelledby="featured-title"><h2 id="featured-title">Featured resources</h2><div class="feature-grid"><a class="resource lavender" href="keyboard-accessibility.html"><h3>Keyboard accessibility</h3><p>Make content usable without a mouse.</p></a><a class="resource peach" href="color-contrast.html"><h3>Color &amp; contrast</h3><p>Make your content easier to read.</p></a></div></section>
+<section id="about" class="about" aria-labelledby="about-title"><h2 id="about-title">Meet Petunia</h2><p>Help Me Petunia is a little corner of the web for curious minds, practical learning, and helpful resources.</p></section>
+</main><footer><p class="footer-flower" aria-hidden="true">&#10047;</p><strong>Help Me Petunia</strong><p>A little help goes a long way.</p><p>&copy; 2026 Help Me Petunia</p><a href="accessibility.html">Accessibility statement</a></footer>
+<script>
+const query = document.querySelector('#query');
+const buttons = [...document.querySelectorAll('[data-filter]')];
+const cards = [...document.querySelectorAll('#resources .resource')];
+let category = 'all';
+function filterResources() {
+ const term = query.value.trim().toLowerCase();
+ let count = 0;
+ cards.forEach(card => {
+  const match = (category === 'all' || card.dataset.category.split(' ').includes(category)) && (card.textContent + ' ' + card.dataset.category).toLowerCase().includes(term);
+  card.hidden = !match;
+  if (match) count++;
+ });
+ document.querySelector('#results').textContent = count ? `${count} resource${count === 1 ? '' : 's'}` : 'No matching resources. Try another search or category.';
+}
+query.addEventListener('input', filterResources);
+buttons.forEach(button => button.addEventListener('click', () => {
+ category = button.dataset.filter;
+ buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+ filterResources();
+}));
+</script></body></html>
