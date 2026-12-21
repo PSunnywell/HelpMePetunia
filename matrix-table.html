@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Can I make a grid table accessible?" name="description"/>
+<title>Can I make a grid table accessible? | Help Me Petunia</title>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+.matrix-scroll { overflow-x:auto; margin:1.5rem 0; }
+.matrix-scroll:focus-visible { outline:3px solid #49364F; outline-offset:4px; }
+.matrix-scroll table { width:100%; border-collapse:collapse; min-width:560px; color: #000; background:#FFFCF6; }
+.matrix-scroll caption { text-align:left; font-weight:bold; padding:0 0 1rem; }
+.matrix-scroll th,.matrix-scroll td { border:1px solid #806b83; padding:12px; text-align:left; vertical-align:top; }
+.matrix-scroll thead th { background:#D4EFDB; }
+.matrix-scroll tbody th { background:#E4D9F5; }
+</style><style>
+/* Black text throughout this page, including links and controls. */
+html body, html body * { color: #000 !important; }
+html body input::placeholder, html body textarea::placeholder { color: #000 !important; opacity: 1; }
+html body ::marker { color: #000 !important; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="header-inner"><a class="brand" href="index.html"><svg aria-hidden="true" height="60" viewbox="0 0 100 100" width="60"><g fill="#e9a8c5"><ellipse cx="50" cy="27" rx="19" ry="24"></ellipse><ellipse cx="50" cy="27" rx="19" ry="24" transform="rotate(72 50 50)"></ellipse><ellipse cx="50" cy="27" rx="19" ry="24" transform="rotate(144 50 50)"></ellipse><ellipse cx="50" cy="27" rx="19" ry="24" transform="rotate(216 50 50)"></ellipse><ellipse cx="50" cy="27" rx="19" ry="24" transform="rotate(288 50 50)"></ellipse></g><circle cx="50" cy="50" fill="#fff1b8" r="17"></circle><g fill="#49364f"><circle cx="44" cy="47" r="2"></circle><circle cx="56" cy="47" r="2"></circle></g><path d="M43 54 Q50 61 57 54" fill="none" stroke="#49364f" stroke-linecap="round" stroke-width="2"></path></svg><span>Help Me Petunia<small>A little help goes a long way.</small></span></a><div class="header-right"><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="training.html">Tips &amp; Tutorials</a><a href="tools (1).html">Tools &amp; Templates</a><a href="policies.html">Laws &amp; Guides</a></nav><div class="site-search-row">
+<search class="site-search">
+<form action="search.html" method="get">
+<label class="visually-hidden" for="site-search-input">Search the site</label>
+<input autocomplete="off" id="site-search-input" name="q" placeholder="Search the site" type="search"/>
+<button type="submit">Search</button>
+</form>
+</search>
+</div></div></div></header>
+<main id="main"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a> / <a href="training.html">Tips &amp; Tutorials</a> / <a href="little-known-fixes.html">Petunia's Little-Known Fixes</a> / <span aria-current="page">Can I make a grid table accessible?</span></nav><section class="lesson-hero mint"><p class="eyebrow">Petunia's Little-Known Fixes</p><h1>Can I make a grid table accessible?</h1><p>Tables</p></section><article class="lesson-body"><section aria-labelledby="example-heading"><h2 id="example-heading">Example of an accessible matrix table</h2><p>This type of table is also known as a pivot table, two-way table, or a matrix table. The following is an example.</p><div class="matrix-scroll" role="region" aria-label="Product availability table" tabindex="0"><table>
+  <caption>2026 Quarterly Product Availability by Region</caption>
+  <thead><tr><th scope="col">Product</th><th scope="col">North America</th><th scope="col">Europe</th><th scope="col">Asia-Pacific</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cloud Sync</th><td>Available</td><td>Available</td><td>Available</td></tr>
+    <tr><th scope="row">Offline Mode</th><td>Available</td><td>Available</td><td>Coming Q3</td></tr>
+    <tr><th scope="row">AI Assistant</th><td>Available</td><td>Beta</td><td>Unavailable</td></tr>
+  </tbody>
+</table></div></section><section class="lesson-check mint"><h2>How it works</h2><p>The caption identifies the table. Column headers use <code>scope="col"</code> and row headers use <code>scope="row"</code>, so assistive technology can associate each data cell with its product and region. More complex tables may require explicit header associations.</p></section><p><a href="little-known-fixes.html">Back to Petunia's Little-Known Fixes</a></p></article></main><footer><p aria-hidden="true" class="footer-flower">✿</p><strong>Help Me Petunia</strong><p>A little help goes a long way.</p><p>© 2026 Help Me Petunia</p><nav aria-label="Footer navigation" class="footer-links"><a href="meet-petunia.html">Meet Petunia</a><a href="support.html">Help &amp; Support</a><a href="accessibility.html">Accessibility Statement</a></nav></footer>
+</body></html>
