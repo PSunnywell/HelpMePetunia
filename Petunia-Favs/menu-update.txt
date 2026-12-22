@@ -1,0 +1,7 @@
+Add this link immediately before the closing </nav> of the main header navigation on every page:
+
+<a href="favs.html">Favs!</a>
+
+On favs.html this is already included with aria-current="page". Keep tools.html as the Tools & Templates destination.
+
+Upload favs.html alongside styles.css. The new page includes its own scoped layout CSS. The header search uses your existing search.html; add Favs! to its search index if desired.
