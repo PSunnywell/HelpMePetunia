@@ -177,3 +177,7 @@ line-height: 1;}.tool-copy h3{margin:0 0 8px}.tool-tag{display:inline-block;back
   align-items: center;
   justify-content: center;
 }
+/* Consistent white header across all pages */
+header {
+  background-color: #fff;
+}
