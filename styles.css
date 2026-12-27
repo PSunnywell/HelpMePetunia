@@ -78,7 +78,6 @@
    Four colors avoid equal neighbors in one-, two- and three-column grids.
    The visible-child selector also keeps the sequence after filtering. */
 .home-categories > .home-category:nth-child(4n+1 of :not([hidden])),
-.card-grid > .resource:nth-child(4n+1 of :not([hidden])),
 .favs-grid > .favs-card:nth-child(4n+1 of :not([hidden])) {
   background-color: #d4efdb !important;
 }
@@ -86,7 +85,6 @@
   background-color: #d4efdb;
 }
 .home-categories > .home-category:nth-child(4n+2 of :not([hidden])),
-.card-grid > .resource:nth-child(4n+2 of :not([hidden])),
 .favs-grid > .favs-card:nth-child(4n+2 of :not([hidden])) {
   background-color: #e4d9f5 !important;
 }
@@ -94,7 +92,6 @@
   background-color: #e4d9f5;
 }
 .home-categories > .home-category:nth-child(4n+3 of :not([hidden])),
-.card-grid > .resource:nth-child(4n+3 of :not([hidden])),
 .favs-grid > .favs-card:nth-child(4n+3 of :not([hidden])) {
   background-color: #ffe4b5 !important;
 }
@@ -102,7 +99,6 @@
   background-color: #ffe4b5;
 }
 .home-categories > .home-category:nth-child(4n+4 of :not([hidden])),
-.card-grid > .resource:nth-child(4n+4 of :not([hidden])),
 .favs-grid > .favs-card:nth-child(4n+4 of :not([hidden])) {
   background-color: #fff1b8 !important;
 }
@@ -157,3 +153,6 @@
     box-shadow: none;
   }
 }
+
+/* Tools cards use their assigned HTML color classes. */
+.resource.other-favs { background-color: var(--lavender); }
