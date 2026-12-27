@@ -31,7 +31,8 @@
 
 /* Individual tool collections */
 .category-pink{background:var(--pink)}.category-mint{background:var(--mint)}.category-lavender{background:var(--lavender)}.category-lemon{background:var(--lemon)}.category-peach{background:var(--peach)}
-.petunia-note{background:var(--lemon);padding:20px 24px;border-radius:16px;margin-bottom:32px}.petunia-note p{margin:8px 0 0}.tool-list{display:grid;gap:16px}.course-materials-results .tool-row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;background:white;border:1px solid #D9CBBB;min-height:0;padding:24px}.tool-row[hidden]{display:none!important}.tool-icon{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:1.8rem;font-weight:bold}.tool-copy h3{margin:0 0 8px}.tool-tag{display:inline-block;background:var(--lavender);padding:4px 12px;border-radius:999px;font-size:.8rem}.tool-copy .tool-visit{margin:14px 0 0;font-weight:bold}.breadcrumbs{flex-wrap:wrap}@media(max-width:460px){.course-materials-results .tool-row{grid-template-columns:1fr;gap:12px;padding:16px}}
+.petunia-note{background:var(--lemon);padding:20px 24px;border-radius:16px;margin-bottom:32px}.petunia-note p{margin:8px 0 0}.tool-list{display:grid;gap:16px}.course-materials-results .tool-row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;background:white;border:1px solid #D9CBBB;min-height:0;padding:24px}.tool-row[hidden]{display:none!important}.tool-icon{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:1.4rem;font-weight:bold;white-space: nowrap;
+line-height: 1;}.tool-copy h3{margin:0 0 8px}.tool-tag{display:inline-block;background:var(--lavender);padding:4px 12px;border-radius:999px;font-size:.8rem}.tool-copy .tool-visit{margin:14px 0 0;font-weight:bold}.breadcrumbs{flex-wrap:wrap}@media(max-width:460px){.course-materials-results .tool-row{grid-template-columns:1fr;gap:12px;padding:16px}}
 
 .tool-copy h3 .tool-name-link { color: #49364F; text-decoration: underline; text-underline-offset: 0.18em; }
 .tool-copy h3 .tool-name-link:hover { text-decoration-thickness: 0.15em; }
@@ -156,3 +157,8 @@
 
 /* Tools cards use their assigned HTML color classes. */
 .resource.other-favs { background-color: var(--lavender); }
+
+/* Full-width Tools grid; preserve authored card colors. */
+#resources .course-materials-layout.no-sidebar {grid-template-columns:minmax(0,1fr)}
+#resources .no-sidebar .course-materials-results {grid-column:1;grid-row:1}
+.resource[hidden]{display:none!important}
