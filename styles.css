@@ -162,3 +162,18 @@ line-height: 1;}.tool-copy h3{margin:0 0 8px}.tool-tag{display:inline-block;back
 #resources .course-materials-layout.no-sidebar {grid-template-columns:minmax(0,1fr)}
 #resources .no-sidebar .course-materials-results {grid-column:1;grid-row:1}
 .resource[hidden]{display:none!important}
+
+.tool-icon.code-icon {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  font-family: monospace;
+  font-size: 22px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
