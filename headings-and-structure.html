@@ -2,13 +2,101 @@
 
 <html lang="en">
 <head>
-<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="Use real heading styles to organize content." name="description"/>
 <title>Headings and structure | Help Me Petunia</title>
 <link href="styles.css" rel="stylesheet"/>
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=orange">
+<style>
+.lesson-breadcrumb { margin:0 0 1rem; padding-bottom:1rem; border-bottom:1px solid #2774AE; }
+.lesson-breadcrumb a,.lesson-layout a { color:#005587; }
+#main-content { padding-top:1.5rem; }
+.lesson-layout { display:grid; grid-template-columns:minmax(190px,250px) minmax(0,1fr); gap:2rem; align-items:start; }
+.lesson-toc { background:#fff; border:1px solid #b7c9d6; border-top:4px solid #2774AE; padding:1rem; }
+.lesson-toc h2 { margin-top:0; font-size:1.2rem; color:#003B5C; }
+.lesson-toc ul { padding-left:1.25rem; }
+.lesson-toc li { margin:.5rem 0; }
+.lesson-body { min-width:0; }
+.lesson-body section { margin:0 0 1.5rem; padding:1rem 0; border-bottom:1px solid #b7c9d6; scroll-margin-top:1rem; }
+.lesson-body h2 { color:#003B5C; margin:0 0 .75rem; }
+.lesson-body p { margin:.5rem 0; }
+.lesson-media { margin:1rem 0; padding:1rem; background:#fff; border:1px solid #b7c9d6; }
+.media-placeholder { min-height:100px; display:grid; place-items:center; border:1px dashed #767676; color:#505050; padding:1rem; text-align:center; }
+.lesson-media figcaption { margin-top:.5rem; }
+.examples { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.examples > div { padding:1rem; border:1px solid #b7c9d6; background:#fff; }
+.examples .preferred { background:#003B5C; color:#fff; }
+.lesson-body .lesson-check { background:#FFF2CC; padding:1rem; border:1px solid #b7c9d6; }
+.lesson-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+.lesson-layout a:focus-visible,.lesson-breadcrumb a:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+@media(max-width:750px) { .lesson-layout,.examples { grid-template-columns:1fr; } }
+</style><style>
+.heading-comparison > div { display:flex; flex-direction:column; gap:.75rem; }
+.heading-comparison h3,.heading-comparison h4 { margin:0; color:inherit; }
+.heading-comparison .sample-course,.heading-comparison .sample-outline { background:#fff; color:#262626; padding:1rem; border:1px solid #b7c9d6; }
+.heading-comparison .sample-title { font-size:1.4rem; font-weight:700; }
+.heading-comparison .sample-h2 { font-size:1.15rem; font-weight:700; }
+.heading-comparison .sample-h3 { font-weight:700; }
+.heading-comparison .sample-outline { flex:1; }
+.sample-outline ul { padding-left:1.15rem; margin:.3rem 0; }
+.heading-code pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+</style><style>
+.heading-comparison .flat-course p { font-size:1rem; font-weight:400; margin:.35rem 0; color:#262626; }
+.heading-comparison .structured-course .sample-title { font-size:1.5rem; color:#003B5C; line-height:1.3; margin:0 0 1rem; }
+.heading-comparison .structured-course .sample-h2 { font-size:1.25rem; color:#005587; margin:1rem 0 .35rem; }
+.heading-comparison .structured-course .sample-h3 { font-size:1.1rem; color:#003B5C; margin:.85rem 0 .25rem; }
+.heading-level { display:inline-block; font-size:.75rem; font-weight:400; color:#505050; margin-left:.25rem; }
+.sample-indent { padding-left:1rem; }
+/* Align the comparison headings across both cards without stretching the explanations. */
+.heading-comparison { align-items:stretch; }
+.heading-comparison > div { display:grid; grid-template-rows:subgrid; grid-row:span 4; gap:.5rem; }
+.heading-comparison .sample-course { padding:.75rem; }
+.heading-comparison .structured-course .sample-title { margin:0 0 .5rem; }
+.heading-comparison .structured-course .sample-h2 { margin:.5rem 0 .2rem; }
+.heading-comparison .structured-course .sample-h3 { margin:.4rem 0 .15rem; }
+.heading-comparison .sample-course p:not([class]) { margin:.2rem 0; }
+.heading-comparison > div > p { margin:0; }
+@media(max-width:750px) {
+  .heading-comparison > div { display:flex; grid-row:auto; gap:.5rem; }
+}
+</style><style>
+.heading-instructions figure { margin:1rem 0; }
+.heading-instructions h4 { margin:0 0 .75rem; color:#003B5C; }
+.interface-example { border:1px solid #b7c9d6; background:#f5f7fa; color:#262626; padding:.75rem; }
+.interface-bar { background:#003B5C; color:#fff; padding:.5rem .75rem; font-weight:600; }
+.interface-controls { display:flex; flex-wrap:wrap; gap:.5rem; padding:.75rem 0; }
+.interface-controls span,.interface-menu { background:#fff; border:1px solid #b7c9d6; padding:.5rem; }
+.interface-label { padding:.4rem; font-size:.9rem; }
+.interface-example .selected-style { background:#e6f1f8; outline:2px solid #005587; outline-offset:-2px; color:#003B5C; font-weight:700; }
+.interface-menu { max-width:15rem; }
+.interface-menu div { padding:.35rem .5rem; }
+.outline-demo { background:white; padding:.75rem; }
+.outline-demo div { padding-left:1rem; margin:.35rem 0; }
+</style><style>
+.lesson-body .demo { border:1px solid #b7c9d6; padding:1rem; background:#fff; margin:1rem 0; }
+.demo-stage { background:#f5f7fa; border:1px solid #b7c9d6; color:#262626; }
+.demo-bar { background:#003B5C; color:white; padding:.75rem; font-weight:bold; }
+.demo-visual { padding:1rem; color:#003B5C; font-weight:bold; border-bottom:1px solid #b7c9d6; min-height:4rem; }
+.demo-step > p { padding:.5rem 1rem; }
+.demo-step[hidden] { display:none !important; }
+.demo-controls { display:flex; flex-wrap:wrap; gap:.5rem; margin:.75rem 0; }
+.demo-controls button { background:#005587; color:white; border:1px solid #005587; padding:.5rem .75rem; font:inherit; cursor:pointer; }
+.demo-controls button:disabled { background:#eee; color:#555; border-color:#aaa; cursor:default; }
+.demo button:focus-visible,.demo summary:focus-visible { outline:3px solid #005587; outline-offset:3px; }
+.demo summary { color:#005587; cursor:pointer; font-weight:bold; }
+</style><style>.demo-progress { display:block; width:100%; height:1rem; accent-color:#2774AE; } .demo-controls button[aria-pressed="true"] { background:#003B5C; }</style><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=orange">
 <link rel="icon" type="image/png" href="icon-192.png?v=orange">
 <link rel="manifest" href="manifest.webmanifest">
+<style>
+header { background: #fff; }
+.lesson-hero { background: #fff2cc; color: #000; }
+.lesson-layout { grid-template-columns: 210px minmax(0,1fr); }
+.lesson-toc { background: #e4d9f5; border: 0; padding: 20px; }
+.lesson-toc h2, .lesson-body h2, .lesson-layout a, .lesson-body { color: #000; }
+.lesson-body .examples .avoid { background: #ffe4b5; color: #000; }
+.lesson-body .examples .preferred { background: #d4efdb; color: #000; }
+@media(max-width:750px) { .lesson-layout { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -21,5 +109,92 @@
 </form>
 </search>
 </div></div></div></header>
-<main id="main"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="techniques.html">Techniques</a><span aria-hidden="true">/</span><span aria-current="page">Headings and structure</span></nav><section aria-labelledby="lesson-title" class="lesson-hero mint"><p class="eyebrow">Let's learn</p><h1 id="lesson-title">Headings and structure</h1><p>Use real heading styles to organize content.</p></section><div class="lesson-layout"><nav aria-label="On this page" class="lesson-toc"><h2>On this page</h2><ul><li><a href="#intro">Introduction</a></li><li><a href="#why">Why it matters</a></li><li><a href="#steps">How to do it</a></li><li><a href="#examples">Examples</a></li><li><a href="#checklist">Quick checklist</a></li><li><a href="#references">Resources</a></li><li><a href="#video">Watch and learn</a></li></ul></nav><article class="lesson-body"><section id="intro"><h2>Introduction</h2><p>Use real heading styles to organize content.</p></section><section id="why"><h2>Why it matters</h2><p>Headings let readers scan and navigate by section.</p></section><section id="steps"><h2>How to do it</h2><ol><li>Identify the main title.</li><li>Apply heading styles in logical order.</li><li>Check the heading outline.</li></ol><figure class="lesson-media pink"><div class="media-placeholder">Instructional image space</div><figcaption>Reserved for a screenshot or illustration.</figcaption></figure><!-- Replace placeholder with an img element with appropriate alt text and update the caption. --></section><section id="examples"><h2>Before and after</h2><div class="examples"><div class="avoid"><strong>Instead of this</strong><p>Bold text used as a heading</p></div><div class="preferred"><strong>Try this</strong><p>A real Heading 2 style</p></div></div></section><section class="lesson-media lavender" id="video"><h2>Watch and learn</h2><div class="media-placeholder video-placeholder">Optional video space</div><p>Video and transcript coming soon.</p><!-- Add a video with controls, captions and a transcript here; do not autoplay. --></section><section class="lesson-check lemon" id="checklist"><h2>Quick checklist</h2><ul><li>Identify the main title.</li><li>Apply heading styles in logical order.</li><li>Check the heading outline.</li></ul></section><section id="references"><h2>Resources</h2><p><a href="https://www.w3.org/WAI/tutorials/page-structure/headings/">W3C guidance: Headings and structure</a></p></section><nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">All tutorials</a><a href="meaningful-links.html">Next tutorial: Writing meaningful links</a></nav></article></div></main><footer><p aria-hidden="true" class="footer-flower">✿</p><strong>Help Me Petunia</strong><p>A little help goes a long way.</p><p>© 2026 Help Me Petunia</p><nav aria-label="Footer navigation" class="footer-links"><a href="meet-petunia.html">Meet Petunia</a><a href="support.html">Help &amp; Support</a><a href="accessibility.html">Accessibility Statement</a></nav></footer>
-</body></html>
+<!-- =======================================================
+       HERO
+       ======================================================= -->
+<main id="main"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="techniques.html">Techniques</a> <span aria-hidden="true">/</span> <span aria-current="page">Headings and structure</span></nav>
+<section class="lesson-hero lemon" aria-labelledby="page-title"><p class="eyebrow">Let's learn</p><h1 id="page-title">Headings and structure</h1><p>Use real heading styles to organize content.</p></section>
+<div class="lesson-layout">
+<nav aria-label="On this page" class="lesson-toc"><h2>On this page</h2><ul><li><a href="#intro">Introduction</a></li><li><a href="#why">Why it matters</a></li><li><a href="#steps">How to do it</a></li><li><a href="#examples">Examples</a></li><li><a href="#video">Watch and learn</a></li><li><a href="#checklist">Quick checklist</a></li><li><a href="#references">Resources</a></li></ul></nav>
+<article class="lesson-body">
+<section id="intro"><h2>Introduction</h2><p>Use real heading styles to organize content.</p><p>Headings form an outline of a page. HTML provides six heading levels, H1 through H6. Typically, H1 identifies the page topic; lower levels organize sections and subsections. Use concise, descriptive headings and nest subsections without jumping levels.</p></section>
+<section id="why"><h2>Why it matters</h2><p>Headings let readers scan and navigate by section.</p><ul><li>Screen reader users can navigate between headings or review a heading list.</li><li>Readers with low vision can scan prominent headings before magnifying text.</li><li>People with reading or cognitive disabilities benefit from clearly organized topics.</li></ul></section>
+<section id="steps"><h2>How to do it</h2><ol><li>Identify the main title.</li><li>Apply heading styles in logical order.</li><li>Check the heading outline.</li></ol>
+<div class="heading-instructions">
+<h3>Apply and check headings in your application</h3>
+<p>The following simplified interface illustrations show where to find heading controls. They are not actual application screenshots; menus may vary by version.</p>
+<figure class="lesson-media">
+<h4>1. Microsoft Word — Styles</h4>
+<div aria-hidden="true" class="interface-example"><div class="interface-bar">Home   |   Insert   |   Layout</div><div class="interface-controls"><span>Normal</span><span class="selected-style">Heading 1</span><span>Heading 2</span><span>Heading 3</span></div><div class="interface-label">Styles</div></div>
+<figcaption>Select the text, open the Home tab, and choose the appropriate built-in heading from Styles. Use Heading 1 for the main topic and Heading 2 or 3 for nested sections.</figcaption>
+</figure>
+<figure class="lesson-media">
+<h4>2. Microsoft Word — Navigation pane</h4>
+<div aria-hidden="true" class="interface-example"><div class="interface-bar">Navigation</div><div class="interface-label">Headings   |   Pages   |   Results</div><div class="outline-demo"><strong>Introduction to Biology</strong><div>Course overview</div><div>Weekly modules<div>Week 1: Cell structure</div><div>Week 2: Genetics</div></div></div></div>
+<figcaption>On the View tab, enable Navigation Pane and select Headings. Review the outline to confirm that sections and subsections are nested logically.</figcaption>
+</figure>
+<figure class="lesson-media">
+<h4>3. Google Docs — Paragraph styles</h4>
+<div aria-hidden="true" class="interface-example"><div class="interface-bar">File   Edit   View   Insert   Format</div><div class="interface-controls"><span>Normal text ▾</span></div><div class="interface-menu"><div>Normal text</div><div>Title</div><div>Subtitle</div><div class="selected-style">Heading 1</div><div>Heading 2</div><div>Heading 3</div></div></div>
+<figcaption>Select the text and open the paragraph styles dropdown (usually labeled Normal text). Choose the appropriate heading level. You can also use Format &gt; Paragraph styles.</figcaption>
+</figure>
+<figure class="lesson-media">
+<h4>4. Bruin Learn — Rich Content Editor</h4>
+<div aria-hidden="true" class="interface-example"><div class="interface-bar">Rich Content Editor</div><div class="interface-controls"><span>Paragraph ▾</span><span><b>B</b></span><span><i>I</i></span></div><div class="interface-menu"><div>Paragraph</div><div class="selected-style">Heading 2</div><div>Heading 3</div><div>Heading 4</div></div></div>
+<figcaption>In the Rich Content Editor, select the text and open the paragraph formatting menu. Start course page sections with Heading 2 when the page title already serves as Heading 1, then use Heading 3 for subsections.</figcaption>
+</figure>
+</div>
+</section>
+<section id="examples">
+<h2>Before and after</h2>
+<p>Compare the same course content before and after applying built-in heading styles.</p>
+<div class="examples heading-comparison">
+<div class="avoid">
+<h3>Before — poor structure</h3>
+<div class="sample-course flat-course">
+<p><strong>Introduction to Biology</strong></p><p><strong>Course overview</strong></p><p>Learn the fundamentals of biology.</p><p><strong>Weekly modules</strong></p><p>Week 1: Cell structure</p><p>Explore the components of a cell.</p><p>Week 2: Genetics</p><p>Learn about inheritance and DNA.</p>
+</div>
+<h4>What's wrong?</h4><p>Text was added using text formatting not by adding built-in heading styles.</p>
+</div>
+<div class="preferred">
+<h3>After — clear structure</h3>
+<div class="sample-course structured-course">
+<p class="sample-title">Introduction to Biology <span class="heading-level">(Heading 1)</span></p>
+<p class="sample-h2">Course overview <span class="heading-level">(Heading 2)</span></p>
+<div class="sample-indent"><p>Learn the fundamentals of biology.</p></div>
+<p class="sample-h2">Weekly modules <span class="heading-level">(Heading 2)</span></p>
+<div class="sample-indent">
+<p class="sample-h3">Week 1: Cell structure <span class="heading-level">(Heading 3)</span></p><p>Explore the components of a cell.</p>
+<p class="sample-h3">Week 2: Genetics <span class="heading-level">(Heading 3)</span></p><p>Learn about inheritance and DNA.</p>
+</div></div>
+<h4>What's improved?</h4><p>Built-in heading styles, distinct text sizes, logical hierarchy, indentation and consistent spacing make the content easier to scan, understand and navigate.</p>
+</div></div>
+<p><strong>Remember:</strong> Making text larger, bold or blue does not automatically make it an accessible heading. Always use the appropriate built-in heading style or HTML heading element.</p>
+<p>The heading numbers in parentheses are instructional labels. These visual samples illustrate a separate course page, rather than adding its heading outline to this tutorial.</p>
+<h3>How the HTML differs</h3>
+<div class="examples heading-code"><div><h4>Before</h4><pre><code>&lt;p&gt;Weekly modules&lt;/p&gt;</code></pre></div><div><h4>After</h4><pre><code>&lt;h2&gt;Weekly modules&lt;/h2&gt;</code></pre></div></div>
+</section>
+<section class="lesson-watch" id="video"><h2>Watch and learn</h2><p>Explore four short, silent, simulated demonstrations. Each has playback controls and a complete text transcript. Application menus may vary by version.</p><section aria-labelledby="demo-title-0" class="demo"><h3 id="demo-title-0">Why headings matter</h3><div class="demo-stage"><div class="demo-step"><div class="demo-bar">Before</div><div class="demo-visual">Introduction to Biology · Course overview · Weekly modules · Week 1 · Week 2</div><p>Text may look like headings but without heading markup a screen reader cannot navigate by them.</p></div><div class="demo-step" hidden=""><div class="demo-bar">Apply structure</div><div class="demo-visual">H1 Introduction to Biology → H2 Course overview → H2 Weekly modules → H3 Week 1 → H3 Week 2</div><p>Apply real heading levels in logical order.</p></div><div class="demo-step" hidden=""><div class="demo-bar">Navigate</div><div class="demo-visual">Heading 1: Introduction to Biology | Heading 2: Course overview | Heading 2: Weekly modules</div><p>A screen reader can navigate between headings. This is a textual simulation, not screen reader audio.</p></div></div><p class="demo-status" role="status">Step 1 of 3</p><progress aria-label="Demonstration playback progress" class="demo-progress" max="12000" value="0"></progress><div class="demo-controls"><button data-action="play" type="button">Play</button><button data-action="pause" disabled="" type="button">Pause</button><button data-action="prev" disabled="" type="button">Previous step</button><button data-action="next" type="button">Next step</button><button data-action="replay" type="button">Replay</button></div><details><summary>Read transcript</summary><ol><li><strong>Before:</strong> Text may look like headings but without heading markup a screen reader cannot navigate by them.</li><li><strong>Apply structure:</strong> Apply real heading levels in logical order.</li><li><strong>Navigate:</strong> A screen reader can navigate between headings. This is a textual simulation, not screen reader audio.</li></ol></details></section><section aria-labelledby="demo-title-1" class="demo"><h3 id="demo-title-1">Microsoft Word</h3><div class="demo-stage"><div class="demo-step"><div class="demo-bar">Select the title</div><div class="demo-visual">Introduction to Biology</div><p>Select the paragraph containing the main title.</p></div><div class="demo-step" hidden=""><div class="demo-bar">Home → Styles</div><div class="demo-visual">Normal | Heading 1 | Heading 2 | Heading 3</div><p>Choose Heading 1 for the main topic, Heading 2 for sections and Heading 3 for subsections.</p></div><div class="demo-step" hidden=""><div class="demo-bar">View → Navigation Pane</div><div class="demo-visual">Introduction to Biology → Weekly modules → Week 1</div><p>Open the Navigation pane and select Headings to check the hierarchy.</p></div></div><p class="demo-status" role="status">Step 1 of 3</p><progress aria-label="Demonstration playback progress" class="demo-progress" max="12000" value="0"></progress><div class="demo-controls"><button data-action="play" type="button">Play</button><button data-action="pause" disabled="" type="button">Pause</button><button data-action="prev" disabled="" type="button">Previous step</button><button data-action="next" type="button">Next step</button><button data-action="replay" type="button">Replay</button></div><details><summary>Read transcript</summary><ol><li><strong>Select the title:</strong> Select the paragraph containing the main title.</li><li><strong>Home → Styles:</strong> Choose Heading 1 for the main topic, Heading 2 for sections and Heading 3 for subsections.</li><li><strong>View → Navigation Pane:</strong> Open the Navigation pane and select Headings to check the hierarchy.</li></ol></details></section><section aria-labelledby="demo-title-2" class="demo"><h3 id="demo-title-2">Google Docs</h3><div class="demo-stage"><div class="demo-step"><div class="demo-bar">Select a section</div><div class="demo-visual">Weekly modules</div><p>Select the paragraph you want to format.</p></div><div class="demo-step" hidden=""><div class="demo-bar">Paragraph styles</div><div class="demo-visual">Normal text | Title | Heading 1 | Heading 2 | Heading 3</div><p>Open the styles dropdown and choose Heading 2 for this section.</p></div><div class="demo-step" hidden=""><div class="demo-bar">Review the outline</div><div class="demo-visual">Introduction to Biology → Weekly modules → Week 1</div><p>Open the document outline and check the nesting of headings.</p></div></div><p class="demo-status" role="status">Step 1 of 3</p><progress aria-label="Demonstration playback progress" class="demo-progress" max="12000" value="0"></progress><div class="demo-controls"><button data-action="play" type="button">Play</button><button data-action="pause" disabled="" type="button">Pause</button><button data-action="prev" disabled="" type="button">Previous step</button><button data-action="next" type="button">Next step</button><button data-action="replay" type="button">Replay</button></div><details><summary>Read transcript</summary><ol><li><strong>Select a section:</strong> Select the paragraph you want to format.</li><li><strong>Paragraph styles:</strong> Open the styles dropdown and choose Heading 2 for this section.</li><li><strong>Review the outline:</strong> Open the document outline and check the nesting of headings.</li></ol></details></section><section aria-labelledby="demo-title-3" class="demo"><h3 id="demo-title-3">Bruin Learn</h3><div class="demo-stage"><div class="demo-step"><div class="demo-bar">Open the Rich Content Editor</div><div class="demo-visual">Weekly modules</div><p>Edit a course page and select the section heading.</p></div><div class="demo-step" hidden=""><div class="demo-bar">Paragraph formatting</div><div class="demo-visual">Paragraph | Heading 2 | Heading 3 | Heading 4</div><p>Choose Heading 2 when the page title is already Heading 1.</p></div><div class="demo-step" hidden=""><div class="demo-bar">Add subsections</div><div class="demo-visual">Heading 2: Weekly modules → Heading 3: Week 1</div><p>Use Heading 3 for subsections, then save and review the page.</p></div></div><p class="demo-status" role="status">Step 1 of 3</p><progress aria-label="Demonstration playback progress" class="demo-progress" max="12000" value="0"></progress><div class="demo-controls"><button data-action="play" type="button">Play</button><button data-action="pause" disabled="" type="button">Pause</button><button data-action="prev" disabled="" type="button">Previous step</button><button data-action="next" type="button">Next step</button><button data-action="replay" type="button">Replay</button></div><details><summary>Read transcript</summary><ol><li><strong>Open the Rich Content Editor:</strong> Edit a course page and select the section heading.</li><li><strong>Paragraph formatting:</strong> Choose Heading 2 when the page title is already Heading 1.</li><li><strong>Add subsections:</strong> Use Heading 3 for subsections, then save and review the page.</li></ol></details></section></section>
+<section class="lesson-check" id="checklist"><h2>Quick checklist</h2><ul><li>Identify the main title.</li><li>Apply heading styles in logical order.</li><li>Check the heading outline.</li></ul><ul><li>Headings exist and begin at H1.</li><li>Subsections follow a logical hierarchy.</li><li>No empty headings appear.</li><li>Visual headings have semantic heading markup.</li><li>Each heading describes its section.</li></ul><p>These checks are a starting point, not a complete accessibility evaluation.</p></section>
+<section id="references"><h2>Resources</h2><p><a href="https://www.w3.org/WAI/tutorials/page-structure/headings/">W3C guidance: Headings and structure</a></p><p><a href="https://www.w3.org/WAI/test-evaluate/easy-checks/headings/">W3C WAI: Headings – Easy Checks (draft update)</a></p><p>Additional guidance adapted from W3C Web Accessibility Initiative (WAI), Headings – Easy Checks, updated 19 March 2024.</p></section>
+<nav aria-label="Tutorial navigation" class="lesson-bottom"><a href="techniques.html">← All tutorials</a><a href="meaningful-links.html">Next tutorial: Writing meaningful links →</a></nav>
+</article></div></main>
+<!-- =======================================================
+       FOOTER
+       ======================================================= -->
+<footer><p aria-hidden="true" class="footer-flower">✿</p><strong>Help Me Petunia</strong><p>A little help goes a long way.</p><p>© 2026 Help Me Petunia</p><nav aria-label="Footer navigation" class="footer-links"><a href="meet-petunia.html">Meet Petunia</a><a href="support.html">Help &amp; Support</a><a href="a11y-stmt.html">Accessibility Statement</a></nav></footer>
+
+<script>
+(function(){
+var players=[];
+document.querySelectorAll('.demo').forEach(function(demo){
+var steps=Array.from(demo.querySelectorAll('.demo-step')), index=0, elapsed=0, timer=null, duration=4000, last=0;
+var b={};demo.querySelectorAll('button[data-action]').forEach(function(x){b[x.dataset.action]=x;});
+var progress=demo.querySelector('progress'), status=demo.querySelector('.demo-status');
+function render(){steps.forEach(function(x,i){x.hidden=i!==index;});progress.value=index*duration+elapsed;status.textContent='Step '+(index+1)+' of '+steps.length+(timer!==null?' — Playing':elapsed===duration?' — Finished':' — Paused');b.prev.disabled=index===0;b.next.disabled=index===steps.length-1;b.play.setAttribute('aria-pressed',String(timer!==null));b.pause.disabled=timer===null;}
+function pause(){if(timer!==null)clearInterval(timer);timer=null;render();}
+function play(){if(timer!==null)return;players.forEach(function(p){p();});if(elapsed>=duration){index=0;elapsed=0;}last=performance.now();timer=setInterval(function(){var now=performance.now();elapsed+=now-last;last=now;if(elapsed>=duration){if(index===steps.length-1){elapsed=duration;pause();return;}index++;elapsed=0;render();}progress.value=index*duration+elapsed;},50);render();}
+players.push(pause);b.play.onclick=play;b.pause.onclick=pause;b.prev.onclick=function(){pause();index=Math.max(0,index-1);elapsed=0;render();};b.next.onclick=function(){pause();index=Math.min(steps.length-1,index+1);elapsed=0;render();};b.replay.onclick=function(){pause();index=0;elapsed=0;play();};render();
+});})();
+</script></body>
+</html>
