@@ -9,7 +9,7 @@
 <link href="apple-touch-icon.png?v=orange" rel="apple-touch-icon" sizes="180x180"/>
 <link href="icon-192.png?v=orange" rel="icon" type="image/png"/>
 <link href="manifest.webmanifest" rel="manifest"/>
-<style>.tool-tag { background: #fff1b8; color: #000; }</style>
+<style>.tool-tag { display: none; }</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -30,47 +30,34 @@
 <h3 id="filters-heading">Filters</h3>
 <button class="filter-clear-all" id="course-materials-clear-all" type="button">Clear All</button>
 </div>
-<fieldset class="course-filter-group" data-filter-group="topics"><legend>Topics</legend>
-<div class="course-filter-group-actions">
-<button class="filter-clear-group" data-clear-group="topics" type="button">Clear</button>
-</div>
-<div class="course-filter-options">
-<label class="course-filter-option"><input data-filter-topic="topics-checkers" type="checkbox"/><span>Accessibility Checkers</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-ada" type="checkbox"/><span>ADA</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-alt-text" type="checkbox"/><span>Alt Text</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-contrast" type="checkbox"/><span>Color Contrast</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-controls" type="checkbox"/><span>Controls</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-images" type="checkbox"/><span>Images</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-links" type="checkbox"/><span>Links</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-section-508" type="checkbox"/><span>Section 508</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-tables" type="checkbox"/><span>Tables</span></label>
-<label class="course-filter-option"><input data-filter-topic="topics-tools" type="checkbox"/><span>Tools</span></label>
-</div>
-</fieldset>
-<fieldset class="course-filter-group" data-filter-group="assistive-coding"><legend>Assistive Technologies</legend>
-<div class="course-filter-group-actions">
-<button class="filter-clear-group" data-clear-group="assistive-coding" type="button">Clear</button>
-</div>
-<div class="course-filter-options">
-<label class="course-filter-option"><input data-filter-topic="assistive-screen-reader" type="checkbox"/><span>Screen readers</span></label>
-<label class="course-filter-option"><input data-filter-topic="assistive-screen-magnification" type="checkbox"/><span>Screen magnification</span></label>
-<label class="course-filter-option"><input data-filter-topic="assistive-high-contrast-mode" type="checkbox"/><span>High contrast mode</span></label>
-<label class="course-filter-option"><input data-filter-topic="assistive-keyboard" type="checkbox"/><span>Keyboard Navigation</span></label>
-</div>
-</fieldset>
-<fieldset class="course-filter-group" data-filter-group="coding"><legend>Coding and Technical Topics</legend>
-<div class="course-filter-group-actions">
-<button class="filter-clear-group" data-clear-group="coding" type="button">Clear</button>
-</div>
-<div class="course-filter-options">
-<label class="course-filter-option"><input data-filter-topic="coding-css" type="checkbox"/><span>CSS</span></label>
-<label class="course-filter-option"><input data-filter-topic="coding-html" type="checkbox"/><span>HTML</span></label>
-<label class="course-filter-option"><input data-filter-topic="coding-javascript" type="checkbox"/><span>JavaScript</span></label>
-<label class="course-filter-option"><input data-filter-topic="coding-svg" type="checkbox"/><span>SVG</span></label>
-<label class="course-filter-option"><input data-filter-topic="coding-wcag" type="checkbox"/><span>WCAG 2.2</span></label>
-</div>
-</fieldset>
-<fieldset class="course-filter-group" data-filter-group="type"><legend>Resource type</legend><div class="course-filter-group-actions"><button class="filter-clear-group" data-clear-group="type" type="button">Clear</button></div><label class="course-filter-option"><input data-filter-topic="Documents" type="checkbox"/><span>Documents</span></label><label class="course-filter-option"><input data-filter-topic="Images" type="checkbox"/><span>Images</span></label><label class="course-filter-option"><input data-filter-topic="Media" type="checkbox"/><span>Media</span></label><label class="course-filter-option"><input data-filter-topic="Web-content" type="checkbox"/><span>Web content</span></label></fieldset></aside><div class="course-materials-results"><p id="course-materials-filter-status" role="status">6 resources shown.</p><div class="tool-list" id="course-materials-grid"><article class="resource tool-row" data-filter-tags="coding-html assistive-screen-reader coding-wcag Documents"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="headings-and-structure.html">Headings and structure</a></h3><p>Learn to organize content with meaningful headings.</p><span class="tool-tag">Documents</span></div></article><article class="resource tool-row" data-filter-tags="topics-links coding-html assistive-screen-reader coding-wcag Web-content"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="meaningful-links.html">Writing meaningful links</a></h3><p>Make link destinations clear to readers.</p><span class="tool-tag">Web content</span></div></article><article class="resource tool-row" data-filter-tags="topics-alt-text topics-images coding-html assistive-screen-reader coding-wcag Images"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="alt-text.html">Writing alternative text</a></h3><p>Choose useful text alternatives for images.</p><span class="tool-tag">Images</span></div></article><article class="resource tool-row" data-filter-tags="topics-tables coding-html assistive-screen-reader coding-wcag Documents"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="accessible-tables.html">Accessible tables</a></h3><p>Learn to identify headers and organize data tables.</p><span class="tool-tag">Documents</span></div></article><article class="resource tool-row" data-filter-tags="coding-html coding-wcag Media"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="media.html">Accessible Media</a></h3><p>Creating media.</p><span class="tool-tag">Media</span></div></article><article class="resource tool-row" data-filter-tags="topics-controls topics-links assistive-keyboard coding-html coding-css coding-javascript coding-wcag Web-content"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="keyboard-accessibility.html">Keyboard accessibility</a></h3><p>Learn how to make functionality available by keyboard.</p><span class="tool-tag">Web content</span></div></article></div></div></div></section>
+<fieldset class="course-filter-group" data-filter-group="topics"><legend>Topics</legend><div class="course-filter-options">
+<label class="course-filter-option"><input data-filter-topic="alt-text" type="checkbox"/><span>Alt text</span></label>
+<label class="course-filter-option"><input data-filter-topic="annotations" type="checkbox"/><span>Annotations</span></label>
+<label class="course-filter-option"><input data-filter-topic="bruin-learn" type="checkbox"/><span>Bruin Learn</span></label>
+<label class="course-filter-option"><input data-filter-topic="color" type="checkbox"/><span>Color</span></label>
+<label class="course-filter-option"><input data-filter-topic="data-visualizations" type="checkbox"/><span>Data visualizations</span></label>
+<label class="course-filter-option"><input data-filter-topic="documents" type="checkbox"/><span>Documents</span></label>
+<label class="course-filter-option"><input data-filter-topic="email" type="checkbox"/><span>Email</span></label>
+<label class="course-filter-option"><input data-filter-topic="fonts" type="checkbox"/><span>Fonts</span></label>
+<label class="course-filter-option"><input data-filter-topic="handwritten-notes" type="checkbox"/><span>Handwritten notes</span></label>
+<label class="course-filter-option"><input data-filter-topic="headings" type="checkbox"/><span>Headings</span></label>
+<label class="course-filter-option"><input data-filter-topic="images" type="checkbox"/><span>Images</span></label>
+<label class="course-filter-option"><input data-filter-topic="kaltura" type="checkbox"/><span>Kaltura</span></label>
+<label class="course-filter-option"><input data-filter-topic="keyboard" type="checkbox"/><span>Keyboard</span></label>
+<label class="course-filter-option"><input data-filter-topic="links" type="checkbox"/><span>Links</span></label>
+<label class="course-filter-option"><input data-filter-topic="long-descriptions" type="checkbox"/><span>Long descriptions</span></label>
+<label class="course-filter-option"><input data-filter-topic="media" type="checkbox"/><span>Media</span></label>
+<label class="course-filter-option"><input data-filter-topic="pdf" type="checkbox"/><span>PDF</span></label>
+<label class="course-filter-option"><input data-filter-topic="presentations" type="checkbox"/><span>Presentations</span></label>
+<label class="course-filter-option"><input data-filter-topic="screen-readers" type="checkbox"/><span>Screen readers</span></label>
+<label class="course-filter-option"><input data-filter-topic="social-media" type="checkbox"/><span>Social media</span></label>
+<label class="course-filter-option"><input data-filter-topic="stem" type="checkbox"/><span>STEM</span></label>
+<label class="course-filter-option"><input data-filter-topic="structure" type="checkbox"/><span>Structure</span></label>
+<label class="course-filter-option"><input data-filter-topic="tableau" type="checkbox"/><span>Tableau</span></label>
+<label class="course-filter-option"><input data-filter-topic="tables" type="checkbox"/><span>Tables</span></label>
+<label class="course-filter-option"><input data-filter-topic="tablet" type="checkbox"/><span>Tablet</span></label>
+<label class="course-filter-option"><input data-filter-topic="testing" type="checkbox"/><span>Testing</span></label>
+</div></fieldset></aside><div class="course-materials-results"><p id="course-materials-filter-status" role="status">6 resources shown.</p><div class="tool-list" id="course-materials-grid"><article class="resource tool-row" data-filter-tags="headings structure documents screen-readers bruin-learn"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="headings-and-structure.html">Headings and structure</a></h3><p>Learn to organize content with meaningful headings.</p><span class="tool-tag">Documents</span></div></article><article class="resource tool-row" data-filter-tags="links documents email social-media screen-readers bruin-learn"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="meaningful-links.html">Writing meaningful links</a></h3><p>Make link destinations clear to readers.</p><span class="tool-tag">Web content</span></div></article><article class="resource tool-row" data-filter-tags="alt-text long-descriptions images documents presentations bruin-learn screen-readers data-visualizations"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="alt-text.html">Writing alternative text</a></h3><p>Choose useful text alternatives for images.</p><span class="tool-tag">Images</span></div></article><article class="resource tool-row" data-filter-tags="tables documents structure screen-readers bruin-learn"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="accessible-tables.html">Accessible tables</a></h3><p>Learn to identify headers and organize data tables.</p><span class="tool-tag">Documents</span></div></article><article class="resource tool-row" data-filter-tags="media kaltura color testing bruin-learn"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="media.html">Accessible Media</a></h3><p>Creating media.</p><span class="tool-tag">Media</span></div></article><article class="resource tool-row" data-filter-tags="keyboard testing"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h3><a class="tool-name-link" href="keyboard-accessibility.html">Keyboard accessibility</a></h3><p>Learn how to make functionality available by keyboard.</p><span class="tool-tag">Web content</span></div></article></div></div></div></section>
 <section aria-labelledby="fixes-title" class="hero category-lavender"><div><p class="eyebrow">Beyond the basics</p><h2 id="fixes-title"><a href="little-known-fixes.html" style="text-decoration:underline">Petunia's Little-Known Fixes</a></h2><p><em>Solutions for tricky problems</em></p><p>Find clever fixes for frustrating accessibility challenges.</p></div><svg aria-hidden="true" focusable="false" height="100" viewbox="0 0 140 140" width="100"><circle cx="70" cy="70" fill="#FFFCF6" r="63"></circle><g fill="#85543B" stroke="#85543B" stroke-width="3.6"><ellipse cx="65" cy="42" rx="20" ry="27" transform="rotate(0 65 65)"></ellipse><ellipse cx="65" cy="42" rx="20" ry="27" transform="rotate(72 65 65)"></ellipse><ellipse cx="65" cy="42" rx="20" ry="27" transform="rotate(144 65 65)"></ellipse><ellipse cx="65" cy="42" rx="20" ry="27" transform="rotate(216 65 65)"></ellipse><ellipse cx="65" cy="42" rx="20" ry="27" transform="rotate(288 65 65)"></ellipse></g><g fill="#D76F0F"><ellipse cx="65" cy="42" rx="20" ry="27" transform="rotate(0 65 65)"></ellipse><ellipse cx="65" cy="42" rx="20" ry="27" transform="rotate(72 65 65)"></ellipse><ellipse cx="65" cy="42" rx="20" ry="27" transform="rotate(144 65 65)"></ellipse><ellipse cx="65" cy="42" rx="20" ry="27" transform="rotate(216 65 65)"></ellipse><ellipse cx="65" cy="42" rx="20" ry="27" transform="rotate(288 65 65)"></ellipse></g><circle cx="65" cy="65" fill="#FFF1B8" r="20"></circle><circle cx="58" cy="62" fill="#49364F" r="2"></circle><circle cx="72" cy="62" fill="#49364F" r="2"></circle><path d="M57 71 Q65 80 73 71" fill="none" stroke="#49364F" stroke-width="2"></path><circle cx="88" cy="87" fill="#D4EFDB" fill-opacity=".8" r="22" stroke="#49364F" stroke-width="4"></circle><path d="M104 104 L123 125" stroke="#49364F" stroke-linecap="round" stroke-width="9"></path></svg></section><section aria-labelledby="stuck-heading" id="little-known-fixes-list" style="margin: 24px 0 40px;"><h3 id="stuck-heading">What are you stuck on?</h3><div class="tool-list"><article class="resource tool-row" style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;background:#D4EFDB;min-height:0"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h4 style="font-size:1.05rem;margin:0 0 .5rem;"><a class="tool-name-link" href="matrix-table.html">Can I make a grid table accessible?</a></h4><p>This type of table is also known as a pivot table, two-way table, or a matrix table. The following is an example.</p><span class="tool-tag">Tables</span></div></article><article class="resource tool-row" style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;background:white;min-height:0"><div aria-hidden="true" class="tool-icon pink">✿</div><div class="tool-copy"><h4 style="font-size:1.05rem;margin:0 0 .5rem;"><a class="tool-name-link" href="fix-pdf-checker.html">My PDF passes the accessibility checker but is not accessible.</a></h4><p>A passing automated report does not establish that a PDF is usable.</p><span class="tool-tag">PDF accessibility</span></div></article><article class="resource tool-row" style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;background:white;min-height:0"><div aria-hidden="true" class="tool-icon mint">✿</div><div class="tool-copy"><h4 style="font-size:1.05rem;margin:0 0 .5rem;"><a class="tool-name-link" href="fix-duplicate-announcements.html">My screen reader announces the same thing twice.</a></h4><p>A control or message is announced more than once.</p><span class="tool-tag">Screen readers</span></div></article><article class="resource tool-row" style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;background:white;min-height:0"><div aria-hidden="true" class="tool-icon lemon">✿</div><div class="tool-copy"><h4 style="font-size:1.05rem;margin:0 0 .5rem;"><a class="tool-name-link" href="fix-missing-focus.html">My keyboard focus disappears.</a></h4><p>The current keyboard position is difficult or impossible to see.</p><span class="tool-tag">Keyboard accessibility</span></div></article><article class="resource tool-row" style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;background:white;min-height:0"><div aria-hidden="true" class="tool-icon peach">✿</div><div class="tool-copy"><h4 style="font-size:1.05rem;margin:0 0 .5rem;"><a class="tool-name-link" href="fix-powerpoint-order.html">My PowerPoint reading order is wrong.</a></h4><p>Slide content is announced in an unexpected order.</p><span class="tool-tag">PowerPoint</span></div></article><article class="resource tool-row" style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;background:white;min-height:0"><div aria-hidden="true" class="tool-icon lavender">✿</div><div class="tool-copy"><h4 style="font-size:1.05rem;margin:0 0 .5rem;"><a class="tool-name-link" href="fix-table-headers.html">My accessible table still confuses screen readers.</a></h4><p>Data cells are announced without useful header context.</p><span class="tool-tag">Tables</span></div></article></div></section><p><a href="index.html#resources">← Back to resources</a></p></main>
 <!-- P-->
 <script>
@@ -79,7 +66,7 @@
       const status = document.getElementById('course-materials-filter-status');
       const clearAll = document.getElementById('course-materials-clear-all');
       const checkboxes = Array.from(document.querySelectorAll('.course-filter-option input[type="checkbox"]'));
-      const groups = Array.from(document.querySelectorAll('.course-filter-group'));
+
       const cards = Array.from(grid.querySelectorAll('.resource'));
 
       const updateFilters = () => {
@@ -92,13 +79,8 @@
 
         cards.forEach((card) => {
           const tags = new Set((card.dataset.filterTags || '').split(/\s+/).filter(Boolean));
-          // Multiple checked boxes within the same group are OR; different groups are AND.
-          const matches = groups.every((group) => {
-            const groupSelected = checkboxes.filter((checkbox) =>
-              checkbox.checked && group.contains(checkbox)
-            );
-            return groupSelected.length === 0 || groupSelected.some((checkbox) => tags.has(checkbox.dataset.filterTopic));
-          });
+          // Match any selected topic.
+          const matches = selected.size === 0 || Array.from(selected).some(topic => tags.has(topic));
 
           const searchMatches = !term || (card.textContent + ' ' + Array.from(tags).map(t => t.replace(/^(topics|assistive|coding)-/, '').replaceAll('-', ' ')).join(' ')).toLowerCase().includes(term);
           card.hidden = !(matches && searchMatches);
@@ -133,6 +115,7 @@
         checkboxes.forEach((checkbox) => {
           checkbox.checked = false;
         });
+        document.getElementById('site-search-input').value = '';
         updateFilters();
       });
 
